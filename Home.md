@@ -13,15 +13,15 @@ Resource Types and Instances have Meta-Types
 
 ResourceType:
 
-    name : string
+    name: string
+    abstract: boolean
     parentID: id
     ListOfAttributes:[Attr1:Type1; Attr2:type2]
 
 ResourceInstance:
 
-    name: string
     ResourcetypeID
-    -ListOfAttributes[value1:type1; value2:type2]
+    ListOfAttributes[value1:type1; value2:type2]
 
 they are saved in mongodb in two seperate documents.
 
