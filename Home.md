@@ -10,6 +10,7 @@ tbd
 
 implementation:
 Resource Types and Instances have Meta-Types
+
 ResourceType:
 
     name : string
