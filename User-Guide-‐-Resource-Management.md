@@ -5,7 +5,7 @@ Resource Type Modelling, Instance Creation, Modification & Deletion
 In Rembrandt, resource types can be created at the "Types" page in the _Organization_ component. When a new resource type should be created, several things can be configured:
 1. A name for the new resource type.
 1. The parent type. Used to built up the resource type hierarchy. All attributes of the parent class will be inherited. Each new type must at least be a sub-type of the root-class _Resource_.
-1- Choose if the class should be abstract. Abstract classes can not have any resources (resource instances). They are only used to refine the hierarchy, non-abstract sub-types of this type can have resource instances again.
+1. Choose if the class should be abstract. Abstract classes can not have any resources (resource instances). They are only used to refine the hierarchy, non-abstract sub-types of this type can have resource instances again.
 1. Set the attributes for the type. For each attribute, a data type can be selected. Additionally, it can be marked as _required_, meaning there can be no resource instance without a value for this attribute. Also, one attribute of the type can be defined as _naming_. When resource instances of this type are displayed, the value of the attribute marked as _naming_ will be used instead of the resource id (e.g. for _Human_, the attribute _name _could be used).
 
 Resource types can not be **modified**, to ensure a consistent structure of all resource instances of this type or sub-types. To **delete **resource types, open the respective detail-view and click _Delete Type_. Resource types can not deleted if there are sub-types defined or resource instances of this type.
