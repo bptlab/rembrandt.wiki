@@ -1,7 +1,7 @@
 Welcome to the Rembrandt wiki!
 
 The new platform for "Resource Management in Business Process Research and Technology".
-In the following sections, you will learn, how to set [up and run](https://rembrandt.gitbook.io/docs/use-case-guide/set-up) and how you can [contribute to the project](https://github.com/o/-LeJ6ft6Md-bWfmr_Qdh/s/-LeJ6kGUyZS2zT96wHZ3/~/changes/47/contributing-1/style-guidelines).
+In the following sections, you will learn, how to set [up and run](https://github.com/bptlab/rembrandt/wiki/3.1-Use%E2%80%90Case-Guide-%E2%80%90-Set%E2%80%90up) and how you can [contribute to the project](https://github.com/bptlab/rembrandt/wiki/4.2-Contributing-%E2%80%90-Project-Management).
 
 The following video demonstrates the tool.
 
